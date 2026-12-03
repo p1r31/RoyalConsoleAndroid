@@ -11,7 +11,7 @@ Evidence labels (mandatory vocabulary, see `skills/honest-reporting-and-evidence
 | UNVERIFIED | not checked in this environment |
 
 Tested build: `app-release.apk` SHA-256
-`a323f933f5afe56c7d476d04254ecac0462b8a22ce20d15314ede157f032977b`,
+`4973dd977dc5f5696afa82c254df644f03fbb0f14e1763c1b859ff8dd1e43c6a`,
 versionName `0.2.4`, versionCode `20401`, signed with certificate SHA-256
 `63d49e0fa9930577baae4191a7d5fce91492b74abd0bb718d456559627664d58`.
 
