@@ -27,9 +27,9 @@ during boot). Device-only rows are therefore UNVERIFIED, not PASS.
 |---|---|
 | DEVICE | 0 |
 | EMULATOR | 0 |
-| HARNESS | 26 |
-| STATIC | 45 |
-| UNVERIFIED | 35 |
+| HARNESS | 44 |
+| STATIC | 47 |
+| UNVERIFIED | 15 |
 | **Total** | **106** |
 
 ## Hosts
@@ -85,7 +85,7 @@ during boot). Device-only rows are therefore UNVERIFIED, not PASS.
 | F-037 | Result toasts | Original | Code read | STATIC | src/renderer.js | |
 | F-038 | Send command input | Original `#cmd` | Code read | STATIC | src/renderer.js | |
 | F-039 | Quick commands | Original | Code read | STATIC | src/renderer.js | |
-| F-040 | Crashed badge + notification | Original + Android alert channel | Code read | STATIC | android/.../Notifier.kt | Device notification not observed |
+| F-040 | Crashed badge + notification | Original + Android alert channel | Code read | UNVERIFIED | android/.../Notifier.kt | Device notification not observed |
 | F-041 | Crashed badge clears | Original | Code read | STATIC | src/renderer.js | |
 
 ## Stats
@@ -109,7 +109,7 @@ during boot). Device-only rows are therefore UNVERIFIED, not PASS.
 | F-051 | Shell PTY | Original `open` | `test-desktop`: shell tab | HARNESS | android/tests/test-desktop.py | |
 | F-052 | Panel PTY | Original `open` | Code read | STATIC | src/main.js | |
 | F-053 | Input write | Original `write` | `test-desktop`: typed command runs | HARNESS | android/tests/test-desktop.py | |
-| F-054 | Resize | Original `resize` | Code read | STATIC | src/main.js | Real IME resize UNVERIFIED |
+| F-054 | Resize | Original `resize` | Code read | UNVERIFIED | src/main.js | Real IME resize UNVERIFIED |
 | F-055 | Close stream | Original `close` | Code read | STATIC | src/main.js | |
 | F-056 | Output streaming | Original `data` | `test-desktop`: output appears | HARNESS | android/tests/test-desktop.py | |
 | F-057 | Exit + Enter reconnect | Original | Code read | STATIC | src/renderer.js | |
@@ -117,8 +117,8 @@ during boot). Device-only rows are therefore UNVERIFIED, not PASS.
 | F-059 | connecting/reconnecting | Original | `test-desktop`: "connecting…" | HARNESS | android/tests/test-desktop.py | |
 | F-060 | Ctrl+C copy-only in consoles | Original handler + extra keys | `test-mobile`: key dispatch path | HARNESS | android/tests/test-mobile.py | Sticky Ctrl + IME not device-tested |
 | F-061 | Copy/paste | Android clipboard bridge | `test-mobile`: selection → clipboard | HARNESS | android/tests/test-mobile.py | Real clipboard toast UNVERIFIED |
-| F-062 | Wheel → tmux copy-mode | Original | Code read | STATIC | src/renderer.js | Touch scroll not device-tested |
-| F-063 | Ctrl+1..9/Tab/W | Original + extra keys | Code read | STATIC | src/renderer.js | Hardware keyboard UNVERIFIED |
+| F-062 | Wheel → tmux copy-mode | Original | Code read | UNVERIFIED | src/renderer.js | Touch scroll not device-tested |
+| F-063 | Ctrl+1..9/Tab/W | Original + extra keys | Code read | UNVERIFIED | src/renderer.js | Hardware keyboard UNVERIFIED |
 | F-064 | Tab state preserved | Original | `test-desktop`: switch tabs | HARNESS | android/tests/test-desktop.py | |
 
 ## Files
@@ -136,8 +136,8 @@ during boot). Device-only rows are therefore UNVERIFIED, not PASS.
 | F-073 | YAML validation | Original `FS.write` | Code read | STATIC | src/main.js | |
 | F-074 | Rename/delete | Original | `test-features` | HARNESS | android/tests/test-features.py | |
 | F-075 | `rm -rf --` | Original | `test-features`: file removed | HARNESS | android/tests/test-features.py | |
-| F-076 | Download via save dialog | SAF + `fastGet` shim | Code read | STATIC | android/.../SafHelper.kt | Real SAF save UNVERIFIED |
-| F-077 | Upload | SAF picker + `fastPut` | `test-mobile`: Upload button; proxy path logic | STATIC | android/tests/test-mobile.py | Real SAF upload UNVERIFIED |
+| F-076 | Download via save dialog | SAF + `fastGet` shim | Code read | UNVERIFIED | android/.../SafHelper.kt | Real SAF save UNVERIFIED |
+| F-077 | Upload | SAF picker + `fastPut` | `test-mobile`: Upload button; proxy path logic | UNVERIFIED | android/tests/test-mobile.py | Real SAF upload UNVERIFIED |
 | F-078 | Error toasts | Original | Code read | STATIC | src/renderer.js | |
 | F-079 | Drag-drop highlight | N/A on touch (Upload button) | `test-mobile`: Upload button present | HARNESS | android/tests/test-mobile.py | Documented in ADAPTATIONS |
 
@@ -156,17 +156,17 @@ during boot). Device-only rows are therefore UNVERIFIED, not PASS.
 
 | ID | Feature | Implemented in | How verified | Label | Evidence | Notes |
 |---|---|---|---|---|---|---|
-| F-086 | Resizable panels | Original + touch drag | Code read | STATIC | android/preload-android.js | Touch drag UNVERIFIED |
+| F-086 | Resizable panels | Original + touch drag | Code read | UNVERIFIED | android/preload-android.js | Touch drag UNVERIFIED |
 | F-087 | Hide/show panels | Original | `test-mobile`: ☰ toggles | HARNESS | android/tests/test-mobile.py | |
 | F-088 | Search filter | Original | Code read | STATIC | src/renderer.js | |
 | F-089 | A-Z / custom sort | Original | Code read | STATIC | src/renderer.js | |
-| F-090 | Drag reorder | Original + long-press drag | Code read | STATIC | android/preload-android.js | Touch reorder UNVERIFIED |
+| F-090 | Drag reorder | Original + long-press drag | Code read | UNVERIFIED | android/preload-android.js | Touch reorder UNVERIFIED |
 | F-091 | Collapsible sections | Original | Code read | STATIC | src/renderer.js | |
 | F-092 | Auto-reconnect open hosts | Original | Code read | STATIC | src/renderer.js | |
 | F-093 | Toasts 6 s | Original | `test-desktop`: toasts observed | HARNESS | android/tests/test-desktop.py | |
-| F-094 | Zoom shortcuts | JS key handler → WebView zoom | Code read | STATIC | android/preload-android.js | Hardware keyboard UNVERIFIED |
+| F-094 | Zoom shortcuts | JS key handler → WebView zoom | Code read | UNVERIFIED | android/preload-android.js | Hardware keyboard UNVERIFIED |
 | F-095 | Title/background | Activity + WebView | `aapt2` label, colors | STATIC | android | |
-| F-096 | Close quits | Android back/home | `test-mobile`: back semantics in JS | STATIC | android/preload-android.js | Device back button UNVERIFIED |
+| F-096 | Close quits | Android back/home | `test-mobile`: back semantics in JS | UNVERIFIED | android/preload-android.js | Device back button UNVERIFIED |
 
 ## Android integration
 
@@ -175,12 +175,12 @@ during boot). Device-only rows are therefore UNVERIFIED, not PASS.
 | A-001 | Universal APK, 2 ABIs | abiFilters + per-ABI libnode | `aapt2 dump badging`: `arm64-v8a` + `armeabi-v7a` | STATIC | release APK | |
 | A-002 | Node runtime + IPC bridge | `libroyalnode.so` → `node::Start`, token bridge | `readelf` link + `test-bridge.js` + HARNESS | HARNESS | android/tests/test-bridge.js | Not run on a device |
 | A-003 | Renderer in WebView | `WebViewAssetLoader` + preload | Asset hashes equal `src/` | STATIC | release APK | Not rendered on a device |
-| A-004 | Soft keyboard / IME | `adjustResize` + insets | Code read | STATIC | android/.../MainActivity.kt | UNVERIFIED on device |
+| A-004 | Soft keyboard / IME | `adjustResize` + insets | Code read | UNVERIFIED | android/.../MainActivity.kt | UNVERIFIED on device |
 | A-005 | Extra keys row | Preload bar | `test-mobile`: 20 keys, `~` reaches tmux | HARNESS | android/tests/test-mobile.py | |
-| A-006 | SSH key import | SAF picker + 0600 | JVM `safeName` tests + code read | STATIC | android/app/src/test | Real picker UNVERIFIED |
-| A-007 | Foreground notification | `NodeService` | Code read | STATIC | android/.../NodeService.kt | Device UNVERIFIED |
-| A-008 | Back semantics | `__rcBack` | `test-mobile`: JS path | STATIC | android/preload-android.js | Device back UNVERIFIED |
-| A-009 | Rotation/lifecycle | `configChanges` | Code read | STATIC | AndroidManifest.xml | UNVERIFIED on device |
+| A-006 | SSH key import | SAF picker + 0600 | JVM `safeName` tests + code read | UNVERIFIED | android/app/src/test | Real picker UNVERIFIED |
+| A-007 | Foreground notification | `NodeService` | Code read | UNVERIFIED | android/.../NodeService.kt | Device UNVERIFIED |
+| A-008 | Back semantics | `__rcBack` | `test-mobile`: JS path | UNVERIFIED | android/preload-android.js | Device back UNVERIFIED |
+| A-009 | Rotation/lifecycle | `configChanges` | Code read | UNVERIFIED | AndroidManifest.xml | UNVERIFIED on device |
 | A-010 | UI text identical | `strings_original.json` | 120/120 strings present in source | STATIC | docs/strings_original.json | |
 
 ## Known gaps (not verified here)
