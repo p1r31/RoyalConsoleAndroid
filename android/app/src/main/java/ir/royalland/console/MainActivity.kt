@@ -98,6 +98,7 @@ class MainActivity : AppCompatActivity() {
         NodeRuntime.ensureStarted(applicationContext)
         NodeRuntime.onFatal = { message -> runOnUiThread { showFatal(message) } }
         NodeRuntime.onBootFinished = { runOnUiThread { checkState() } }
+        checkState()
         configureWebView()
         startForegroundService()
         requestNotificationPermission()
@@ -117,7 +118,15 @@ class MainActivity : AppCompatActivity() {
 
     private fun waitForRenderer() {
         Thread({
-            val connected = NodeRuntime.bridge.awaitNode(30_000)
+            // Fail fast on a boot error instead of always waiting 30 s (B-08).
+            val deadline = System.currentTimeMillis() + 30_000
+            while (!NodeRuntime.bridge.isNodeConnected &&
+                NodeRuntime.fatalError == null &&
+                System.currentTimeMillis() < deadline
+            ) {
+                try { Thread.sleep(200) } catch (_: InterruptedException) { break }
+            }
+            val connected = NodeRuntime.bridge.isNodeConnected
             runOnUiThread {
                 if (NodeRuntime.fatalError != null) return@runOnUiThread
                 if (connected) loadRenderer()
