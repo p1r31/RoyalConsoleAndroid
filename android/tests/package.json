@@ -1,0 +1,6 @@
+{
+  "name": "royalconsole-android-tests",
+  "private": true,
+  "description": "Desktop/mobile integration harness for the RoyalConsole Android port",
+  "dependencies": { "ws": "^8.18.0" }
+}
