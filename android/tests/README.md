@@ -2,8 +2,8 @@
 
 These suites run the **unmodified** renderer (`src/renderer.js`), the Android
 preload shim and the **unmodified** main process (`src/main.js`) through the
-`electron` shim and the loopback bridge, against a real SSH + tmux server, in
-Chromium. They verify the parity rows marked **D**/**M** in `docs/PARITY.md`.
+`electron` shim and the authenticated loopback bridge, against a real SSH +
+tmux server, in Chromium. They provide the HARNESS evidence in `docs/PARITY.md`.
 
 ## Requirements
 
@@ -27,6 +27,10 @@ ssh-keygen -t ed25519 -N '' -f /tmp/rc-test/ssh_host_ed25519_key
 ## Run
 
 ```bash
+# Node tests (no device): bridge token + fetch-native tamper tests
+node test-bridge.js
+bash test-fetch-native.sh
+
 export RC_ROOT=$(cd .. && pwd)
 export RC_TEST=/tmp/rc-test
 export RC_KEY=$RC_TEST/ssh/id_ed25519
