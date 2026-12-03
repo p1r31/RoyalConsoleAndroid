@@ -1,0 +1,165 @@
+{
+  "_comment": "User-facing strings that do not exist in the Windows app. Each one is an Android-only control or platform message required to make an existing feature usable on a phone. No original string was translated, reworded or removed.",
+  "strings": [
+    {
+      "string": "Import key",
+      "where": "host form, next to 'Private key file'",
+      "why": "Android has no accessible ~/.ssh, so the key file must be imported through the Storage Access Framework"
+    },
+    {
+      "string": "Upload",
+      "where": "files tab toolbar",
+      "why": "drag & drop upload does not exist on touch"
+    },
+    {
+      "string": "Esc",
+      "where": "extra keys row",
+      "why": "soft keyboard has no Esc key"
+    },
+    {
+      "string": "Ctrl",
+      "where": "extra keys row",
+      "why": "sticky modifier for the soft keyboard"
+    },
+    {
+      "string": "Alt",
+      "where": "extra keys row",
+      "why": "sticky modifier for the soft keyboard"
+    },
+    {
+      "string": "Tab",
+      "where": "extra keys row",
+      "why": "soft keyboard has no Tab key"
+    },
+    {
+      "string": "↑",
+      "where": "extra keys row",
+      "why": "arrow keys"
+    },
+    {
+      "string": "↓",
+      "where": "extra keys row",
+      "why": "arrow keys"
+    },
+    {
+      "string": "←",
+      "where": "extra keys row",
+      "why": "arrow keys"
+    },
+    {
+      "string": "→",
+      "where": "extra keys row",
+      "why": "arrow keys"
+    },
+    {
+      "string": "|",
+      "where": "extra keys row",
+      "why": "pipe for shell commands"
+    },
+    {
+      "string": "~",
+      "where": "extra keys row",
+      "why": "home shortcut in shell commands"
+    },
+    {
+      "string": "/",
+      "where": "extra keys row",
+      "why": "path separator"
+    },
+    {
+      "string": "-",
+      "where": "extra keys row",
+      "why": "command flags"
+    },
+    {
+      "string": "PgUp",
+      "where": "extra keys row",
+      "why": "scrollback"
+    },
+    {
+      "string": "PgDn",
+      "where": "extra keys row",
+      "why": "scrollback"
+    },
+    {
+      "string": "Home",
+      "where": "extra keys row",
+      "why": "line start"
+    },
+    {
+      "string": "End",
+      "where": "extra keys row",
+      "why": "line end"
+    },
+    {
+      "string": "Copy",
+      "where": "extra keys row",
+      "why": "touch replacement for Ctrl+C / right-click copy"
+    },
+    {
+      "string": "Paste",
+      "where": "extra keys row",
+      "why": "touch replacement for Ctrl+V / right-click paste"
+    },
+    {
+      "string": "Sel",
+      "where": "extra keys row",
+      "why": "touch text-selection mode"
+    },
+    {
+      "string": "⌨",
+      "where": "extra keys row",
+      "why": "show/hide the soft keyboard"
+    },
+    {
+      "string": "RoyalConsole is running",
+      "where": "foreground service notification",
+      "why": "Android requires a persistent notification for a foreground service; replaces the Windows tray"
+    },
+    {
+      "string": "RoyalConsole: node runtime did not start",
+      "where": "toast on startup failure",
+      "why": "fatal Android runtime error"
+    },
+    {
+      "string": "Restart",
+      "where": "fatal dialog button",
+      "why": "restart the app after the Node runtime stops"
+    },
+    {
+      "string": "Close",
+      "where": "fatal dialog button",
+      "why": "dismiss the fatal dialog"
+    },
+    {
+      "string": "Quit",
+      "where": "foreground notification action",
+      "why": "close sessions and exit; Android has no window close button"
+    },
+    {
+      "string": "This device uses 16 KB memory pages, which the bundled Node runtime does not support.",
+      "where": "fatal dialog message",
+      "why": "the prebuilt Node runtime is 4 KB aligned"
+    },
+    {
+      "string": "The embedded Node runtime could not be loaded on this device.",
+      "where": "fatal dialog message",
+      "why": "native library load failure"
+    },
+    {
+      "string": "RoyalConsole stopped unexpectedly.",
+      "where": "fatal dialog message",
+      "why": "Node exited; the process must be restarted"
+    },
+    {
+      "string": "RoyalConsole could not start its Node runtime.",
+      "where": "fatal dialog message",
+      "why": "handshake timeout"
+    },
+    {
+      "string": "RoyalConsole failed to start: ",
+      "where": "fatal dialog message prefix",
+      "why": "boot exception detail follows"
+    }
+  ]
+}

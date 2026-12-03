@@ -1,0 +1,602 @@
+[
+  {
+    "string": "RoyalConsole",
+    "file": "index.html",
+    "context": "Document title and header wordmark"
+  },
+  {
+    "string": "Show or hide servers",
+    "file": "index.html",
+    "context": "title attribute of the sidebar toggle button"
+  },
+  {
+    "string": "Ctrl+Tab switch · Ctrl+W close · select to copy · right-click paste",
+    "file": "index.html",
+    "context": "header hint"
+  },
+  {
+    "string": "Broadcast",
+    "file": "index.html",
+    "context": "header button"
+  },
+  {
+    "string": "Show or hide details",
+    "file": "index.html",
+    "context": "title attribute of the info-panel toggle button"
+  },
+  {
+    "string": "Search consoles",
+    "file": "index.html",
+    "context": "search input placeholder"
+  },
+  {
+    "string": "A-Z",
+    "file": "index.html",
+    "context": "initial sort button label"
+  },
+  {
+    "string": "Pick a console on the left",
+    "file": "index.html",
+    "context": "empty state"
+  },
+  {
+    "string": "Name",
+    "file": "renderer.js",
+    "context": "host / console / group form label"
+  },
+  {
+    "string": "Address",
+    "file": "renderer.js",
+    "context": "host form label"
+  },
+  {
+    "string": "Port",
+    "file": "renderer.js",
+    "context": "host form label"
+  },
+  {
+    "string": "User",
+    "file": "renderer.js",
+    "context": "host form label"
+  },
+  {
+    "string": "Login with",
+    "file": "renderer.js",
+    "context": "host form label (select key/password/agent)"
+  },
+  {
+    "string": "Private key file",
+    "file": "renderer.js",
+    "context": "host form label"
+  },
+  {
+    "string": "Key passphrase",
+    "file": "renderer.js",
+    "context": "host form label"
+  },
+  {
+    "string": "Password",
+    "file": "renderer.js",
+    "context": "host form label"
+  },
+  {
+    "string": "my server",
+    "file": "renderer.js",
+    "context": "host form placeholder"
+  },
+  {
+    "string": "example.com",
+    "file": "renderer.js",
+    "context": "host form placeholder"
+  },
+  {
+    "string": "22",
+    "file": "renderer.js",
+    "context": "host form placeholder"
+  },
+  {
+    "string": "root",
+    "file": "renderer.js",
+    "context": "host form placeholder"
+  },
+  {
+    "string": "empty = ~/.ssh/id_ed25519",
+    "file": "renderer.js",
+    "context": "key path placeholder"
+  },
+  {
+    "string": "only if the key has one",
+    "file": "renderer.js",
+    "context": "passphrase placeholder"
+  },
+  {
+    "string": "saved, leave empty to keep",
+    "file": "renderer.js",
+    "context": "placeholder when a secret is stored"
+  },
+  {
+    "string": "key",
+    "file": "renderer.js",
+    "context": "Login with option"
+  },
+  {
+    "string": "password",
+    "file": "renderer.js",
+    "context": "Login with option"
+  },
+  {
+    "string": "agent",
+    "file": "renderer.js",
+    "context": "Login with option"
+  },
+  {
+    "string": "New host",
+    "file": "renderer.js",
+    "context": "form title"
+  },
+  {
+    "string": "Host",
+    "file": "renderer.js",
+    "context": "form title"
+  },
+  {
+    "string": "Group",
+    "file": "renderer.js",
+    "context": "console form label"
+  },
+  {
+    "string": "Folder",
+    "file": "renderer.js",
+    "context": "console form label"
+  },
+  {
+    "string": "Start command",
+    "file": "renderer.js",
+    "context": "console form label"
+  },
+  {
+    "string": "Stop command",
+    "file": "renderer.js",
+    "context": "console form label"
+  },
+  {
+    "string": "survival",
+    "file": "renderer.js",
+    "context": "console name placeholder"
+  },
+  {
+    "string": "optional",
+    "file": "renderer.js",
+    "context": "console group placeholder"
+  },
+  {
+    "string": "~/server",
+    "file": "renderer.js",
+    "context": "console folder placeholder"
+  },
+  {
+    "string": "./start.sh",
+    "file": "renderer.js",
+    "context": "console start command placeholder"
+  },
+  {
+    "string": "stop",
+    "file": "renderer.js",
+    "context": "console stop command placeholder"
+  },
+  {
+    "string": "New console",
+    "file": "renderer.js",
+    "context": "form title"
+  },
+  {
+    "string": "Console",
+    "file": "renderer.js",
+    "context": "form title"
+  },
+  {
+    "string": "Name (empty = delete)",
+    "file": "renderer.js",
+    "context": "group form label"
+  },
+  {
+    "string": "Consoles matching (regex)",
+    "file": "renderer.js",
+    "context": "group form label"
+  },
+  {
+    "string": "Panel command",
+    "file": "renderer.js",
+    "context": "group form label"
+  },
+  {
+    "string": "^survival\\d+$",
+    "file": "renderer.js",
+    "context": "group regex placeholder"
+  },
+  {
+    "string": "cd ~/server && ./manage.sh",
+    "file": "renderer.js",
+    "context": "group panel command placeholder"
+  },
+  {
+    "string": "New group",
+    "file": "renderer.js",
+    "context": "form title"
+  },
+  {
+    "string": "shell",
+    "file": "renderer.js",
+    "context": "plain-shell item label"
+  },
+  {
+    "string": "files",
+    "file": "renderer.js",
+    "context": "files item label"
+  },
+  {
+    "string": "+ console",
+    "file": "renderer.js",
+    "context": "sidebar action"
+  },
+  {
+    "string": "+ group",
+    "file": "renderer.js",
+    "context": "sidebar action"
+  },
+  {
+    "string": "+ host",
+    "file": "renderer.js",
+    "context": "sidebar action"
+  },
+  {
+    "string": "panel",
+    "file": "renderer.js",
+    "context": "group panel shortcut"
+  },
+  {
+    "string": "edit",
+    "file": "renderer.js",
+    "context": "group / host edit shortcut"
+  },
+  {
+    "string": "crashed",
+    "file": "renderer.js",
+    "context": "console badge"
+  },
+  {
+    "string": "connecting…",
+    "file": "renderer.js",
+    "context": "host status while connecting"
+  },
+  {
+    "string": "offline",
+    "file": "renderer.js",
+    "context": "host status after a failed connect"
+  },
+  {
+    "string": "retry",
+    "file": "renderer.js",
+    "context": "prefix of 'retry n/3'"
+  },
+  {
+    "string": "Open shell",
+    "file": "renderer.js",
+    "context": "button for a host shell"
+  },
+  {
+    "string": "Stats",
+    "file": "renderer.js",
+    "context": "details section title"
+  },
+  {
+    "string": "Actions",
+    "file": "renderer.js",
+    "context": "details section title"
+  },
+  {
+    "string": "Send command",
+    "file": "renderer.js",
+    "context": "details section title"
+  },
+  {
+    "string": "Quick commands",
+    "file": "renderer.js",
+    "context": "details section title"
+  },
+  {
+    "string": "Status",
+    "file": "renderer.js",
+    "context": "stats card label"
+  },
+  {
+    "string": "CPU · RAM",
+    "file": "renderer.js",
+    "context": "stats card label"
+  },
+  {
+    "string": "Uptime",
+    "file": "renderer.js",
+    "context": "stats card label"
+  },
+  {
+    "string": "Running",
+    "file": "renderer.js",
+    "context": "console status"
+  },
+  {
+    "string": "Stopped",
+    "file": "renderer.js",
+    "context": "console status"
+  },
+  {
+    "string": "Start",
+    "file": "renderer.js",
+    "context": "actions button"
+  },
+  {
+    "string": "Stop",
+    "file": "renderer.js",
+    "context": "actions button"
+  },
+  {
+    "string": "Restart",
+    "file": "renderer.js",
+    "context": "actions button"
+  },
+  {
+    "string": "Kill",
+    "file": "renderer.js",
+    "context": "actions button"
+  },
+  {
+    "string": "Edit",
+    "file": "renderer.js",
+    "context": "actions button"
+  },
+  {
+    "string": "Remove",
+    "file": "renderer.js",
+    "context": "actions button"
+  },
+  {
+    "string": "command to send",
+    "file": "renderer.js",
+    "context": "send-command input placeholder"
+  },
+  {
+    "string": "+ quick command",
+    "file": "renderer.js",
+    "context": "quick command button"
+  },
+  {
+    "string": "say restart in 5 min",
+    "file": "renderer.js",
+    "context": "quick command placeholder"
+  },
+  {
+    "string": "Quick command",
+    "file": "renderer.js",
+    "context": "form title"
+  },
+  {
+    "string": "Command",
+    "file": "renderer.js",
+    "context": "form label"
+  },
+  {
+    "string": "reconnecting…",
+    "file": "renderer.js",
+    "context": "terminal message before re-attach"
+  },
+  {
+    "string": "Disconnected. Press Enter to reconnect.",
+    "file": "renderer.js",
+    "context": "terminal message when the stream exits"
+  },
+  {
+    "string": "press Enter to retry",
+    "file": "renderer.js",
+    "context": "terminal message after an attach failure"
+  },
+  {
+    "string": "Connection lost, reconnecting…",
+    "file": "renderer.js",
+    "context": "terminal message when the host closes"
+  },
+  {
+    "string": "Nothing selected. Ctrl+C is blocked in server consoles so the server is not stopped by accident.",
+    "file": "renderer.js",
+    "context": "toast"
+  },
+  {
+    "string": "Copied",
+    "file": "renderer.js",
+    "context": "toast"
+  },
+  {
+    "string": "All",
+    "file": "renderer.js",
+    "context": "broadcast select-all button"
+  },
+  {
+    "string": "None",
+    "file": "renderer.js",
+    "context": "broadcast select-none button"
+  },
+  {
+    "string": "selected",
+    "file": "renderer.js",
+    "context": "broadcast counter suffix"
+  },
+  {
+    "string": "Delay (s)",
+    "file": "renderer.js",
+    "context": "broadcast delay label"
+  },
+  {
+    "string": "Cancel",
+    "file": "renderer.js",
+    "context": "form / broadcast cancel button"
+  },
+  {
+    "string": "Send",
+    "file": "renderer.js",
+    "context": "broadcast send button"
+  },
+  {
+    "string": "No running consoles",
+    "file": "renderer.js",
+    "context": "broadcast empty list"
+  },
+  {
+    "string": "say Restart in 5 minutes",
+    "file": "renderer.js",
+    "context": "broadcast command placeholder"
+  },
+  {
+    "string": "Connect to a host first",
+    "file": "renderer.js",
+    "context": "toast"
+  },
+  {
+    "string": "Type a command",
+    "file": "renderer.js",
+    "context": "toast"
+  },
+  {
+    "string": "Pick at least one console",
+    "file": "renderer.js",
+    "context": "toast"
+  },
+  {
+    "string": "Sent to",
+    "file": "renderer.js",
+    "context": "toast prefix: 'Sent to N/M console(s)'"
+  },
+  {
+    "string": "console(s)",
+    "file": "renderer.js",
+    "context": "toast suffix"
+  },
+  {
+    "string": "connection lost, reconnecting",
+    "file": "renderer.js",
+    "context": "toast suffix after host name"
+  },
+  {
+    "string": "Up",
+    "file": "renderer.js",
+    "context": "files toolbar button"
+  },
+  {
+    "string": "Refresh",
+    "file": "renderer.js",
+    "context": "files toolbar button"
+  },
+  {
+    "string": "Back",
+    "file": "renderer.js",
+    "context": "editor toolbar button"
+  },
+  {
+    "string": "Save",
+    "file": "renderer.js",
+    "context": "editor toolbar button"
+  },
+  {
+    "string": "download",
+    "file": "renderer.js",
+    "context": "file row action"
+  },
+  {
+    "string": "rename",
+    "file": "renderer.js",
+    "context": "file row action"
+  },
+  {
+    "string": "delete",
+    "file": "renderer.js",
+    "context": "file row action"
+  },
+  {
+    "string": "Rename",
+    "file": "renderer.js",
+    "context": "form title"
+  },
+  {
+    "string": "Delete",
+    "file": "renderer.js",
+    "context": "confirm dialog prefix"
+  },
+  {
+    "string": "?",
+    "file": "renderer.js",
+    "context": "confirm dialog suffix"
+  },
+  {
+    "string": "empty",
+    "file": "renderer.js",
+    "context": "empty directory listing"
+  },
+  {
+    "string": "File too large",
+    "file": "renderer.js",
+    "context": "toast"
+  },
+  {
+    "string": "Not a text file",
+    "file": "renderer.js",
+    "context": "toast"
+  },
+  {
+    "string": "saving...",
+    "file": "renderer.js",
+    "context": "editor status"
+  },
+  {
+    "string": "saved",
+    "file": "renderer.js",
+    "context": "editor status"
+  },
+  {
+    "string": "B",
+    "file": "renderer.js",
+    "context": "size unit"
+  },
+  {
+    "string": " KB",
+    "file": "renderer.js",
+    "context": "size unit"
+  },
+  {
+    "string": " MB",
+    "file": "renderer.js",
+    "context": "size unit"
+  },
+  {
+    "string": "📁",
+    "file": "renderer.js",
+    "context": "directory icon"
+  },
+  {
+    "string": "📄",
+    "file": "renderer.js",
+    "context": "file icon"
+  },
+  {
+    "string": "on",
+    "file": "renderer.js",
+    "context": "notification body 'name on host stopped'"
+  },
+  {
+    "string": "stopped",
+    "file": "renderer.js",
+    "context": "notification body"
+  },
+  {
+    "string": "toasts",
+    "file": "index.html",
+    "context": "toast container id (not visible)"
+  }
+]
