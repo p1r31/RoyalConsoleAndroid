@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <!-- White crown silhouette; simplified to stay legible at 24 dp. -->
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M4,7 L7,11 L12,4 L17,11 L20,7 L20,15 L4,15 Z"/>
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M4,16 h16 v2.5 h-16 Z"/>
+</vector>

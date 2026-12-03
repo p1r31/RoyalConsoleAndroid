@@ -1,3 +1,19 @@
-node_modules/
+/node_modules/
 dist/
 .claude/
+
+# Android build outputs and generated/vendored inputs
+android/local.properties
+android/.gradle/
+android/build/
+android/app/build/
+android/app/.cxx/
+android/app/src/main/jniLibs/
+android/app/src/main/assets/
+android/tests/node_modules/
+*.apk
+*.aab
+*.jks
+*.keystore
+evidence/
+.agent/
