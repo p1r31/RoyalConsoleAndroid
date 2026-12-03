@@ -136,6 +136,7 @@ gradle.taskGraph.whenReady {
 val fetchNative by tasks.registering(Exec::class) {
     workingDir = project.file("..")
     commandLine("bash", "fetch-native.sh")
+    if (project.hasProperty("x86")) environment("RC_WITH_X86", "1")
     inputs.file("../fetch-native.sh")
     outputs.dir("src/main/jniLibs")
 }
